@@ -1,6 +1,6 @@
 # Prompt 01: <short title>
 
-**Task:** what I wanted the AI to do
+**Task:** teach me photosynthesis
 
 ## Weak prompt (before)
 ```
