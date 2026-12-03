@@ -39,8 +39,17 @@ Finds it difficult to understand how plants produce food and release oxygen.
 
 Unable to connect photosynthesis with real-life examples, such as how a mango tree makes its own food.
 ## Change made
+Explained photosynthesis using simple, student-friendly words.
 
+Used diagrams to explain the process clearly.
+
+Explained the role of sunlight, water, carbon dioxide and chlorophyll.
+
+Connected the topic with real-life examples, such as a mango tree making food.
+
+Repeated key concepts through questioning and revision.
 ## Result after change
 Improved / No change / Worse
-
+The student showed better understanding of photosynthesis, identified its basic requirements, and explained the process with the help of real-life examples.
 ## Honest conclusion
+ The student showed improvement in understanding photosynthesis after using simple explanations, diagrams and real-life examples. However, further revision and practice are needed to gain complete confidence and understand the concept independently.
