@@ -29,7 +29,15 @@ FORMAT / AUDIENCE / TONE: class 8 student
 | Copilot | after | 5 | 5 | 5 | 4 |
 
 ## Failure observed
+Student struggles to understand the meaning of photosynthesis.
 
+Unable to identify the role of sunlight and chlorophyll.
+
+Confuses the raw materials (water and carbon dioxide).
+
+Finds it difficult to understand how plants produce food and release oxygen.
+
+Unable to connect photosynthesis with real-life examples, such as how a mango tree makes its own food.
 ## Change made
 
 ## Result after change
