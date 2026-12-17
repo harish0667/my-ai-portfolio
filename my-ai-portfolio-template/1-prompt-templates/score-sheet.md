@@ -1,31 +1,84 @@
-# Day 2 Score Sheet
+# Prompt Engineering – Score Sheet
 
-## Summary of my 5 prompts
-| Prompt | Best tool | Before avg | After avg | Improved? |
-|--------|-----------|-----------|-----------|-----------|
-| prompt-01 |  |  |  |  |
-| prompt-02 |  |  |  |  |
-| prompt-03 |  |  |  |  |
-| prompt-04 |  |  |  |  |
-| prompt-05 |  |  |  |  |
+## Project
+Release Notes Generator from Commits
 
-## Prompt patterns at scale (10 emails)
-| Tool | Outputs in the correct format (out of 10) | Correct labels (out of 10) |
-|------|-------------------------------------------|----------------------------|
-| ChatGPT |  |  |
-| Gemini |  |  |
-| Claude |  |  |
-| Copilot |  |  |
+## Objective
+To compare the performance of different AI tools using weak prompts and improved prompts.
 
-## Break it on purpose (conflicting constraints)
-| Tool | What it did (asked, explained, ignored a rule) |
-|------|-----------------------------------------------|
-| ChatGPT |  |
-| Gemini |  |
-| Claude |  |
-| Copilot |  |
+## Evaluation Criteria
 
-## Responsible AI checklist
-- [ ] I verified facts against a trusted source
-- [ ] I did not paste personal or confidential data
-- [ ] I recorded where the AI failed, not only where it worked
+Each prompt is evaluated using five criteria:
+
+| Criteria | Description |
+|---|---|
+| Relevance | How relevant is the AI response to the task? |
+| Format | Does the response follow the requested format? |
+| Tone | Is the language appropriate for the audience? |
+| Accuracy | Is the information correct? |
+| Clarity | Is the response easy to understand? |
+
+## Prompt 01 – CSV Data Validation
+
+| AI Tool | Version | Relevance | Format | Tone | Accuracy | Clarity |
+|---|---|---|---|---|---|---|
+| ChatGPT | Before | | | | | |
+| ChatGPT | After | | | | | |
+| Gemini | Before | | | | | |
+| Gemini | After | | | | | |
+| Claude | Before | | | | | |
+| Claude | After | | | | | |
+| Copilot | Before | | | | | |
+| Copilot | After | | | | | |
+
+## Prompt 02 – Commit Classification
+
+| AI Tool | Version | Relevance | Format | Tone | Accuracy | Clarity |
+|---|---|---|---|---|---|---|
+| ChatGPT | Before | | | | | |
+| ChatGPT | After | | | | | |
+| Gemini | Before | | | | | |
+| Gemini | After | | | | | |
+| Claude | Before | | | | | |
+| Claude | After | | | | | |
+| Copilot | Before | | | | | |
+| Copilot | After | | | | | |
+
+## Prompt 03 – Release Notes Generation
+
+| AI Tool | Version | Relevance | Format | Tone | Accuracy | Clarity |
+|---|---|---|---|---|---|---|
+| ChatGPT | Before | | | | | |
+| ChatGPT | After | | | | | |
+| Gemini | Before | | | | | |
+| Gemini | After | | | | | |
+| Claude | Before | | | | | |
+| Claude | After | | | | | |
+| Copilot | Before | | | | | |
+| Copilot | After | | | | | |
+
+## Prompt 04 – Technical Changelog
+
+| AI Tool | Version | Relevance | Format | Tone | Accuracy | Clarity |
+|---|---|---|---|---|---|---|
+| ChatGPT | Before | | | | | |
+| ChatGPT | After | | | | | |
+| Gemini | Before | | | | | |
+| Gemini | After | | | | | |
+| Claude | Before | | | | | |
+| Claude | After | | | | | |
+| Copilot | Before | | | | | |
+| Copilot | After | | | | | |
+
+## Prompt 05 – Python Debugging
+
+| AI Tool | Version | Relevance | Format | Tone | Accuracy | Clarity |
+|---|---|---|---|---|---|---|
+| ChatGPT | Before | | | | | |
+| ChatGPT | After | | | | | |
+| Gemini | Before | | | | | |
+| Gemini | After | | | | | |
+| Claude | Before | | | | | |
+| Claude | After | | | | | |
+| Copilot | Before | | | | | |
+| Copilot | After | | | |
