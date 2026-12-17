@@ -4,11 +4,11 @@
 
 **Try the application here:**
 
-[Launch Release Notes Generator – Live Demo](https://harish0667-ai-portfolio.streamlit.app/)
+my-ai-portfolio ∙ main ∙ my-ai-portfolio-template/4-mini-project/app.py
 
 ## GitHub Repository
 
-[View Source Code on GitHub](https://github.com/harish0667/my-ai-portfolio)
+
 
 ## Project Overview
 
