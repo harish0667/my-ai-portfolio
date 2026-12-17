@@ -2,19 +2,17 @@
 
 ## Live Demo
 
-**Try the application here:**
+Click below to use my deployed application:
 
-my-ai-portfolio ∙ main ∙ my-ai-portfolio-template/4-mini-project/app.py
+[**OPEN LIVE DEMO –&#x20;**&#x6D;y-ai-portfolio ∙ main ∙ my-ai-portfolio-template/4-mini-project/app.py](https://harish0667-ai-portfolio.streamlit.app/)
 
 ## GitHub Repository
 
-
+[https://github.com/harish0667/my-ai-portfolio.git](https://github.com/harish0667/my-ai-portfolio.git)
 
 ## Project Overview
 
 The Release Notes Generator from Commits is an AI-powered application that automatically generates user-friendly release notes and technical changelogs from Git commit history.
-
-It helps developers reduce manual documentation work and organize software updates.
 
 ## Technologies Used
 
@@ -26,7 +24,7 @@ It helps developers reduce manual documentation work and organize software updat
 
 ## Key Features
 
-1. Upload Git commit history using a CSV file.
+1. Upload Git commit history using CSV files.
 2. Validate uploaded commit data.
 3. Filter commits based on release versions.
 4. Classify commits into features, bug fixes and improvements.
@@ -36,7 +34,7 @@ It helps developers reduce manual documentation work and organize software updat
 
 ## Dataset
 
-The project uses a CSV dataset containing:
+The project uses the following CSV columns:
 
 - commit_hash
 - author
@@ -45,40 +43,26 @@ The project uses a CSV dataset containing:
 - files_changed
 - release_tag
 
-## How to Run Locally
+## Project Files
 
-1. Clone the repository:
-
-   `git clone https://github.com/harish0667/my-ai-portfolio.git`
-
-2. Navigate to the project folder:
-
-   `cd my-ai-portfolio/my-ai-portfolio-template/4-mini-project`
-
-3. Install dependencies:
-
-   `pip install -r requirements.txt`
-
-4. Configure your Groq API key securely using Streamlit secrets or a local environment file.
-
-5. Run the application:
-
-   `streamlit run app.py`
-
-## Project Output
-
-The application generates:
-- User-friendly release notes.
-- Technical changelogs.
+- app.py – Main application code.
+- notes.csv – Commit dataset.
+- requirements.txt – Required Python libraries.
+- README.md – Project documentation.
 
 ## Learning Outcomes
 
-- Learned Python application development.
-- Gained experience with Generative AI.
-- Practiced CSV data processing using Pandas.
-- Learned Streamlit application deployment.
-- Understood AI-assisted documentation automation.
+- Python application development.
+- Generative AI integration.
+- CSV processing using Pandas.
+- Streamlit application development and deployment.
+- Automated documentation generation.
 
 ## Author
 
-GitHub: [harish0667](https://github.com/harish0667)
+GitHub Profile: [Harish Arun](https://github.com/harish0667)
+
+## Project Links
+
+- **Live Application:** [https://harish0667-ai-portfolio.streamlit.app/](https://harish0667-ai-portfolio.streamlit.app/)
+- **GitHub Repository:** [https://github.com/harish0667/my-ai-portfolio](https://github.com/harish0667/my-ai-portfolio)
